@@ -1,0 +1,60 @@
+{
+  "menu": {
+    "desayunos": {
+      "label": "Desayunos",
+      "icon": "egg",
+      "items": [
+        { "nombre": "Huevos Revueltos", "precio": 4000, "descripcion": "Huevos frescos revueltos, ligeros y esponjosos" },
+        { "nombre": "Huevos Revueltos con Queso", "precio": 4500, "descripcion": "Queso fundido que se derrite en cada bocado" },
+        { "nombre": "Huevos Revueltos con Jamón", "precio": 4500, "descripcion": "Jamón de primera con huevo tierno" },
+        { "nombre": "Huevos Revueltos con Jamón y Queso", "precio": 5000, "descripcion": "Lo mejor de ambos mundos en un plato" },
+        { "nombre": "Sándwich de Jamón y Palta", "precio": 5500, "descripcion": "Pan tostado, jamón selecto y palta cremosa" }
+      ]
+    },
+    "sandwichesCalientes": {
+      "label": "Sándwiches Calientes",
+      "icon": "sandwich",
+      "items": [
+        { "nombre": "Barros Jarpa Jamón y Queso Fundido", "precio": 7000, "descripcion": "El clásico meloso que todos amamos" },
+        { "nombre": "Lomito de Cerdo y Queso Fundido", "precio": 7000, "descripcion": "Cerdo tierno con queso que hila" },
+        { "nombre": "Lomito de Cerdo Italiano", "precio": 7000, "descripcion": "Tomate, cebolla y el punto perfecto" },
+        { "nombre": "Lomito de Cerdo Completo", "precio": 7000, "descripcion": "Todo lo que amas en un sándwich" },
+        { "nombre": "Churrasco Res con Queso Fundido", "precio": 7000, "descripcion": "Res jugosa y queso derretido, irresistible" },
+        { "nombre": "Churrasco Res Italiano", "precio": 7000, "descripcion": "Sabor intenso con frescura de tomate y cebolla" },
+        { "nombre": "Churrasco Res Chacarero", "precio": 7000, "descripcion": "Porotos verdes crujientes, ensalada fresca" },
+        { "nombre": "Hamburguesa Italiana", "precio": 7000, "descripcion": "Carne jugosa con tomate y cebolla caramelizada" },
+        { "nombre": "Hamburguesa Completa", "precio": 7000, "descripcion": "La completa definitiva, queso fundido y más" }
+      ]
+    },
+    "cafesYRefrescos": {
+      "label": "Cafés y Refrescos",
+      "icon": "cup",
+      "items": [
+        { "nombre": "Té (Variedad de Sabores)", "precio": 2500, "descripcion": "Relaja y disfruta de sabores reconfortantes" },
+        { "nombre": "Café Americano", "precio": 2500, "descripcion": "Café puro, fuerte y aromático" },
+        { "nombre": "Capuccino", "precio": 2500, "descripcion": "Leche cremosa con espuma perfecta" },
+        { "nombre": "Mocaccino", "precio": 2500, "descripcion": "Café, chocolate y leche, combinación ganadora" },
+        { "nombre": "Milo con Leche", "precio": 2000, "descripcion": "Cálido y reconfortante, clásico de siempre" },
+        { "nombre": "Bebidas en Lata", "precio": 2000, "descripcion": "Refresco frío para cualquier momento" },
+        { "nombre": "Agua Mineral o Saborizada", "precio": 2500, "descripcion": "Hidratación pura y natural" },
+        { "nombre": "Jugos Watts Selección Botella", "precio": 3000, "descripcion": "Jugo de verdad, fresco y nutritivo" },
+        { "nombre": "Monster (Variedades)", "precio": 3000, "descripcion": "Energía y sabor en cada sorbo" }
+      ]
+    },
+    "asYVienesas": {
+      "label": "As y Vienesas",
+      "icon": "hotdog",
+      "items": [
+        { "nombre": "As Italiano Mayo Casera", "precio": 4500, "descripcion": "Hot dog gourmet con mayo casera" },
+        { "nombre": "As Italiano Mayo Casera XL", "precio": 7000, "descripcion": "Doble porción, doble satisfacción" },
+        { "nombre": "Completo Italiano Standard", "precio": 2500, "descripcion": "El completo que todos conocemos y amamos" },
+        { "nombre": "Completo Italiano XL", "precio": 4500, "descripcion": "Generoso y abundante, para los hambrientos" },
+        { "nombre": "Completo Dinámico XL", "precio": 5000, "descripcion": "Con extras que lo hacen especial" },
+        { "nombre": "Salchipapas", "precio": 4500, "descripcion": "Papas crujientes con salchichas doradas" },
+        { "nombre": "Papas Fritas 250 g", "precio": 3500, "descripcion": "Crujientes por fuera, blandas por dentro" },
+        { "nombre": "Empanadas de Horno", "precio": 2800, "descripcion": "Horneadas, crujientes, rellenas de sabor" },
+        { "nombre": "Empanadas Fritas", "precio": 2500, "descripcion": "Doradas y crocantes, irresistibles" }
+      ]
+    }
+  }
+}
