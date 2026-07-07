@@ -34,7 +34,7 @@
         { "nombre": "Café Americano", "precio": 2500, "descripcion": "Café puro, fuerte y aromático" },
         { "nombre": "Capuccino", "precio": 2500, "descripcion": "Leche cremosa con espuma perfecta" },
         { "nombre": "Mocaccino", "precio": 2500, "descripcion": "Café, chocolate y leche, combinación ganadora" },
-        { "nombre": "Milo con Leche", "precio": 2000, "descripcion": "Cálido y reconfortante, clásico de siempre" },
+        { "nombre": "Milo con Leche", "precio": 2500, "descripcion": "Cálido y reconfortante, clásico de siempre" },
         { "nombre": "Bebidas en Lata", "precio": 2000, "descripcion": "Refresco frío para cualquier momento" },
         { "nombre": "Agua Mineral o Saborizada", "precio": 2500, "descripcion": "Hidratación pura y natural" },
         { "nombre": "Jugos Watts Selección Botella", "precio": 3000, "descripcion": "Jugo de verdad, fresco y nutritivo" },
